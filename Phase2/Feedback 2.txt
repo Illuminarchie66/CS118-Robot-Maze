@@ -1,0 +1,25 @@
+Exercise 1:
+	Utility methods : 2:1
+	Junction data storage : 1st
+	Explorer/Backtrack controls : 1st
+	Complexity analysis : 2:2
+	Software engineering : 1st
+	Ex 1 Mark : 72
+	No location storage : Could use utility methods more effectively. Well engineered explore and backtrack controllers. Poor/No understanding of worst-case analysis. Good use of documentation. No need to make juncCoords array list in RobotData as static  counting walls and getting the nonwall directions can be inside a utility function
+
+Exercises 2 & 3:
+	No location storage : 1st
+	Loopy mazes : 1st
+	Ex 2 Mark : 80
+	Explorer 2 and 3 Comments : Good use of documentation. why use a Deque instead of a Stack? Also no need to make it static
+
+Grand Finale:
+	Systematic search : High 1st
+	Solves mazes perfectly : 1st
+	Solves loopy mazes : 1st
+	Style/Documentation : High 1st
+	Design/Modularity/Engineering : 1st
+	GF Mark : 92
+	GrandFinale Comments : Solution does not solve loopy mazes. Good use of documentation. Unable to solve loopy mazes (fires exceptions at GrandFinale.pathController(GrandFinale.java:124))
+
+ Final Mark / 100: 82

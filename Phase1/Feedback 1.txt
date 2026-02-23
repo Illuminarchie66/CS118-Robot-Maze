@@ -1,0 +1,35 @@
+Exercise 1:
+	No Collisions : High 1st
+	Logging Output : High 1st
+	Assessment of Probability : 2:1
+	Comments : 1st
+	Good Coding Practices : 2:2
+	Preamble : 1st
+	Ex 1 Mark : 76
+	Exercise 1 Comments : Good string construction. There is a good commenting style / structure. Code did not compile (class name issue) and after fixing it didn’t reach the target. Over engineered way more than the requirement. Robot will change direction only if there is a wall infront which is not the expected. In accurate additional logging string present
+
+Exercise 2:
+	Balanced Probabilities : High 1st
+	AHEAD Bias : 3rd
+	1/8 Change : 1st
+	Comments : 1st
+	Good Coding Practices : 2:2
+	Preamble : High 1st
+	Ex 2 Mark : 68
+	Exercise 2 Comments : There is a good commenting style / structure. Code is well structured. Code did not compile (class name issue)  unwanted logging lines found
+
+Exercise 3:
+	isTargetNorth/East : High 1st
+	headingLook method : 2:1
+	headingController method : High 1st
+	Use of Controller : 1st
+	ControlTest use : 1st
+	Explanation of Testing : Fail
+	Comments : 1st
+	Good Coding Practices : 2:2
+	Modularisation : High 1st
+	Assessment of Specification : 2:1
+	Ex 3 Mark : 70
+	Exercise 3 Comments : There is a good commenting style / structure. Code is modular. Code did not compile (class name issue). As per the guide isTargetXXXX should take one parameter (robot) and return a number  which is not whats implemented.
+
+ Final Mark: 71
